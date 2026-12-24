@@ -143,11 +143,6 @@ function HomePage() {
           </Link>
           <div className="flex shrink-0 items-center gap-1">
             <Button asChild variant="ghost" size="sm" className="rounded-2xl">
-              <Link to="/store" aria-label="متجر المنتجات">
-                <ShoppingBag className="size-4" /> <span className="hidden sm:inline">المتجر</span>
-              </Link>
-            </Button>
-            <Button asChild variant="ghost" size="sm" className="rounded-2xl">
               <Link to="/track" aria-label="متابعة حالة الأليف">
                 <Search className="size-4" /> <span className="hidden sm:inline">المتابعة</span>
               </Link>
@@ -186,6 +181,11 @@ function HomePage() {
                 <a href={`tel:${CLINIC.phones[0]}`}>
                   <Phone className="size-4" /> اتصل بنا
                 </a>
+              </Button>
+              <Button asChild size="lg" variant="outline" className="w-full rounded-2xl sm:w-auto">
+                <Link to="/store" aria-label="متجر المنتجات">
+                  <ShoppingBag className="size-4" /> المتجر
+                </Link>
               </Button>
             </div>
           </div>
