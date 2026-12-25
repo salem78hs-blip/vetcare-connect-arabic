@@ -182,6 +182,12 @@ function HomePage() {
                   <CalendarCheck className="size-5" /> احجز الآن
                 </a>
               </Button>
+              <Button asChild size="lg" variant="secondary" className="w-full rounded-2xl sm:w-auto">
+        <Link to="/store">
+          <ShoppingBag className="size-4" />
+          المتجر
+        </Link>
+      </Button>
               <Button asChild size="lg" variant="outline" className="w-full rounded-2xl sm:w-auto">
                 <a href={`tel:${CLINIC.phones[0]}`}>
                   <Phone className="size-4" /> اتصل بنا
