@@ -122,11 +122,6 @@ function HomePage() {
           </Link>
           <div className="flex shrink-0 items-center gap-1">
             <Button asChild variant="ghost" size="sm" className="rounded-2xl">
-              <Link to="/store" aria-label="متجر المنتجات">
-                <ShoppingBag className="size-4" /> <span className="hidden sm:inline">المتجر</span>
-              </Link>
-            </Button>
-            <Button asChild variant="ghost" size="sm" className="rounded-2xl">
               <Link to="/track" aria-label="متابعة حالة الأليف">
                 <Search className="size-4" /> <span className="hidden sm:inline">المتابعة</span>
               </Link>
@@ -155,16 +150,21 @@ function HomePage() {
             <p className="mt-4 flex items-center gap-2 text-sm font-medium text-foreground">
               <Clock className="size-4 shrink-0 text-primary" /> استقبال يومي — يفضّل الحجز المسبق
             </p>
-            <div className="mt-6 flex flex-col gap-2 sm:flex-row sm:flex-wrap">
-              <Button asChild size="lg" className="w-full rounded-2xl sm:w-auto">
+            <div className="mt-6 flex flex-col gap-2">
+              <Button asChild size="lg" className="w-full rounded-2xl">
                 <a href="#booking">
                   <CalendarCheck className="size-5" /> احجز الآن
                 </a>
               </Button>
-              <Button asChild size="lg" variant="outline" className="w-full rounded-2xl sm:w-auto">
+              <Button asChild size="lg" variant="outline" className="w-full rounded-2xl">
                 <a href={`tel:${CLINIC.phones[0]}`}>
                   <Phone className="size-4" /> اتصل بنا
                 </a>
+              </Button>
+              <Button asChild size="lg" variant="secondary" className="w-full rounded-2xl">
+                <Link to="/store">
+                  <ShoppingBag className="size-4" /> المتجر
+                </Link>
               </Button>
             </div>
           </div>
