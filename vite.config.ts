@@ -12,4 +12,8 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  vite: {
+    // Allow the hosted preview host (*.vercel.run) and other proxied hosts to reach the dev server.
+    server: { allowedHosts: true },
+  },
 });
